@@ -1,0 +1,23 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+keystore/
+keystore.properties
+*.jks
+*.keystore
+.idea/
+captures/
+
+# iOS / Xcode
+ios/build/
+ios/DerivedData/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# OS / editors
+.DS_Store
+*.swp
